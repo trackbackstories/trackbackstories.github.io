@@ -1,0 +1,30 @@
+@font-face{font-family:"Press Start 2P";src:url(assets/PressStart2P-latin.woff2) format("woff2");font-display:swap}
+:root{--bg:#0b1026;--card:#151b3d;--line:#2a3470;--ink:#f4f1e8;--ink2:#b9c0e8;--gold:#ffd23f;--pink:#f0506e}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-wrap:break-word;margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:820px;margin:0 auto;padding:28px 20px 56px}
+a{color:var(--gold);-webkit-tap-highlight-color:transparent}
+a:hover{color:#fff}
+.px{font-family:"Press Start 2P",monospace;letter-spacing:.02em}
+header.top{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+header.top img{width:56px;height:56px;image-rendering:pixelated;border-radius:8px}
+header.top a{text-decoration:none;color:var(--gold);font-size:18px}
+.hero{padding:34px 0 18px}
+.hero h1{font-size:clamp(26px,6vw,44px);line-height:1.25;margin:0 0 14px;color:var(--gold);text-shadow:4px 4px 0 var(--pink)}
+.tag{font-size:13px;color:var(--pink);margin:0 0 18px}
+.lead{font-size:19px;color:var(--ink);max-width:640px}
+.follow{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 8px}
+.follow a{display:inline-block;border:2px solid var(--gold);color:var(--gold);text-decoration:none;padding:9px 14px;border-radius:6px;font-weight:700;-webkit-tap-highlight-color:transparent}
+.follow a:hover,.follow a:focus-visible{background:var(--gold);color:var(--bg)}
+h2{font-size:15px;color:var(--gold);margin:40px 0 14px;line-height:1.5}
+.eps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;list-style:none;padding:0;margin:0}
+.eps img{width:100%;height:auto;display:block;border-radius:6px;border:2px solid var(--line)}
+.eps span{display:block;font-size:14px;color:var(--ink2);margin-top:6px;line-height:1.35}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 20px}
+.legal h1{font-size:20px;color:var(--gold);line-height:1.4}
+.legal h2{font-size:13px}
+.legal p,.legal li{color:var(--ink)}
+.muted{color:var(--ink2);font-size:14px}
+footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:var(--ink2);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 18px}
+footer a{color:var(--ink2)}
